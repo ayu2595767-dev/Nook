@@ -35,7 +35,3 @@ npm run sync   # 同步到 iOS / Android 工程
 ## 技术栈
 
 Capacitor + Vite + React，一套代码出 Android / iOS / Web。
-
-## 许可证
-
-MIT
